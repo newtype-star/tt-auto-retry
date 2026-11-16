@@ -1,0 +1,15 @@
+{
+    "tt_auto_retry.title": "自动重试",
+    "tt_auto_retry.retrying": "接口返回 ${0}，${3} 秒后进行第 ${1}/${2} 次重试",
+    "tt_auto_retry.retrying_now": "接口返回 ${0}，立即进行第 ${1}/${2} 次重试",
+    "tt_auto_retry.succeeded": "第 ${0} 次重试成功",
+    "tt_auto_retry.exhausted": "已重试 ${0} 次，接口仍返回 ${1}",
+    "tt_auto_retry.invalid_max_retries": "重试次数需为 ${0}–${1} 的整数",
+    "tt_auto_retry.invalid_retry_delay": "等待时间需为 ${0}–${1} 秒",
+    "tt_auto_retry.invalid_status_codes": "状态码需为 400–599 的整数，多个用逗号分隔",
+    "tt_auto_retry.panel.enabled": "聊天补全请求失败时自动重试",
+    "tt_auto_retry.panel.max_retries": "最多重试次数",
+    "tt_auto_retry.panel.retry_delay": "每次重试前等待（秒）",
+    "tt_auto_retry.panel.status_codes": "触发重试的状态码",
+    "tt_auto_retry.panel.hint": "多个状态码用逗号分隔，例如 429, 503。回复已经开始输出后不再重试。"
+}

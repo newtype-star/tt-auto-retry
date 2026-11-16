@@ -1,0 +1,15 @@
+{
+    "display_name": "Auto Retry",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "i18n": {
+        "zh-cn": "locales/zh-cn.json",
+        "zh-tw": "locales/zh-tw.json"
+    },
+    "author": "newtype-star",
+    "version": "1.0.0",
+    "description": "Retries chat completion requests that fail with HTTP 429 or other configured upstream status codes.",
+    "homePage": "https://github.com/newtype-star/tt-auto-retry"
+}

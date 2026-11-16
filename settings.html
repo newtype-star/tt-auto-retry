@@ -1,0 +1,30 @@
+<div class="tt-auto-retry-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b data-i18n="tt_auto_retry.title">Auto Retry</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <label class="checkbox_label">
+                <input type="checkbox" data-setting="enabled">
+                <span data-i18n="tt_auto_retry.panel.enabled">Retry failed chat completion requests</span>
+            </label>
+
+            <label>
+                <span data-i18n="tt_auto_retry.panel.max_retries">Maximum retries</span>
+                <input type="number" class="text_pole" data-setting="maxRetries" step="1">
+            </label>
+
+            <label>
+                <span data-i18n="tt_auto_retry.panel.retry_delay">Wait before each retry (seconds)</span>
+                <input type="number" class="text_pole" data-setting="retryDelaySeconds" step="0.5">
+            </label>
+
+            <label>
+                <span data-i18n="tt_auto_retry.panel.status_codes">Status codes that trigger a retry</span>
+                <input type="text" class="text_pole" data-setting="retryStatusCodes" placeholder="429">
+            </label>
+            <small data-i18n="tt_auto_retry.panel.hint">Separate several status codes with commas, for example 429, 503. A reply that has started streaming is not retried.</small>
+        </div>
+    </div>
+</div>

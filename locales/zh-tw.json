@@ -1,0 +1,15 @@
+{
+    "tt_auto_retry.title": "自動重試",
+    "tt_auto_retry.retrying": "介面回傳 ${0}，${3} 秒後進行第 ${1}/${2} 次重試",
+    "tt_auto_retry.retrying_now": "介面回傳 ${0}，立即進行第 ${1}/${2} 次重試",
+    "tt_auto_retry.succeeded": "第 ${0} 次重試成功",
+    "tt_auto_retry.exhausted": "已重試 ${0} 次，介面仍回傳 ${1}",
+    "tt_auto_retry.invalid_max_retries": "重試次數需為 ${0}–${1} 的整數",
+    "tt_auto_retry.invalid_retry_delay": "等待時間需為 ${0}–${1} 秒",
+    "tt_auto_retry.invalid_status_codes": "狀態碼需為 400–599 的整數，多個以逗號分隔",
+    "tt_auto_retry.panel.enabled": "聊天補全請求失敗時自動重試",
+    "tt_auto_retry.panel.max_retries": "最多重試次數",
+    "tt_auto_retry.panel.retry_delay": "每次重試前等待（秒）",
+    "tt_auto_retry.panel.status_codes": "觸發重試的狀態碼",
+    "tt_auto_retry.panel.hint": "多個狀態碼以逗號分隔，例如 429, 503。回覆已經開始輸出後不再重試。"
+}
